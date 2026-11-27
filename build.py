@@ -524,9 +524,17 @@ pages["/coaching/"] = dict(title="Coaching de vida en Bogotá y online | Space t
 """, cta_title="Da el siguiente paso con acompañamiento", cta_sub="Agenda tu sesión de coaching, presencial o por Zoom.", cta_btn="Agenda tu sesión")
 
 # ------------------------------------------------------------------ GONG
-pages["/gong/"] = dict(title="Baño de gong en Bogotá · Baño de sonido | Space to Rise",
- desc="Baño de gong en Bogotá: relajación profunda, liberación emocional y equilibrio energético. Sesiones individuales, grupales y para empresas.", og="/assets/img/p/gong-hero.jpg",
- body=hero(IMG + "p/gong-hero.jpg", "Sana y transforma tu vida con la vibración del sonido", "Una técnica de relajación profunda que se alcanza a través de las vibraciones de este instrumento ancestral.", kicker="Baños de gong", pos="center 50%", btn="Reserva tu sesión", cta2=("Para empresas", "/empresas/")) + f"""
+GONG_FAQ = [
+    ("¿Qué es el sound healing o baño de gong?", "Es una sesión de relajación guiada por el sonido. Te recuestas cómodamente y el gong, tocado en vivo, te envuelve con sus vibraciones. El sonido ayuda a que la mente se aquiete y el cuerpo se relaje profundamente."),
+    ("¿Qué se siente durante un baño de gong?", "Cada persona lo vive distinto. Es común sentir una relajación profunda, sensaciones de vibración en el cuerpo, imágenes o recuerdos y, al final, calma y claridad. No hay una forma correcta de vivirlo."),
+    ("¿Necesito experiencia previa en meditación?", "No. Solo necesitas recostarte, respirar y dejarte llevar por el sonido. Es una puerta de entrada muy amable para quienes nunca han meditado."),
+    ("¿Las sesiones pueden ser grupales o para empresas?", "Sí. Hay sesiones individuales, grupales para tu familia o amigos, y sesiones de sound healing para equipos de trabajo dentro de los programas de bienestar para empresas."),
+    ("¿Hay casos en los que deba consultar antes?", "Si estás embarazada, tienes epilepsia, un marcapasos o una condición de salud que te preocupe, consulta antes con tu médico y cuéntamelo al reservar. El sound healing es un acompañamiento complementario y no reemplaza el diagnóstico ni el tratamiento médico."),
+]
+gong_faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in GONG_FAQ]}, ensure_ascii=False)
+pages["/gong/"] = dict(title="Baño de gong y sound healing en Bogotá | Space to Rise",
+ desc="Baño de gong y sound healing en Bogotá: relajación profunda, liberación emocional y calma para tu sistema nervioso. Sesiones individuales, grupales y para empresas.", og="/assets/img/p/gong-hero.jpg", ld=gong_faq_ld,
+ body=hero(IMG + "p/gong-hero.jpg", "Sana y transforma tu vida con la vibración del sonido", "Una técnica de relajación profunda que se alcanza a través de las vibraciones de este instrumento ancestral.", kicker="Baños de gong · Sound healing en Bogotá", pos="center 50%", btn="Reserva tu sesión", cta2=("Para empresas", "/empresas/")) + f"""
 <section class="pad-s"><div class="wrap hrs" style="grid-template-columns:.8fr 1.2fr">
   <div class="hrs__media"><div class="media"><img src="{IMG}p/gong-2.jpg" alt="Andrea tocando el gong en una sesión de sound healing" loading="lazy"></div></div>
   <div>
@@ -543,6 +551,9 @@ pages["/gong/"] = dict(title="Baño de gong en Bogotá · Baño de sonido | Spac
     <p class="it fade d2" style="margin:20px 0 10px">Regálate esta experiencia única y déjame acompañarte en este viaje sonoro hacia tu bienestar.</p>
     <p class="small muted fade" style="margin:0">El sound healing es un acompañamiento complementario y no reemplaza el diagnóstico ni el tratamiento médico.</p>
   </div>
+</div></section>
+<section class="pad-s bg-stone"><div class="wrap narrow">{sec_title("Preguntas sobre el sound healing")}
+  <div class="acc stagger">{''.join(f'<div class="acc__item"><button class="acc__q">{q}<i></i></button><div class="acc__a"><div><div class="inner"><p>{a}</p></div></div></div></div>' for q, a in GONG_FAQ)}</div>
 </div></section>
 """, cta_title="Reserva tu baño de gong", cta_sub="Sesiones individuales, grupales y para empresas.", cta_btn="Reserva tu sesión")
 

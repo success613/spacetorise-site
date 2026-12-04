@@ -386,7 +386,7 @@ pages["/"] = dict(title="Hipnoterapia en Bogotá · Hipnosis clínica RTT | Spac
   {sec_title("Audios de autohipnosis", ("Ver todos", "/shop/#audios"))}
   {cats_html()}
 </div></section>
-
+<!--HOME_GUIAS-->
 {tcards(['rtt', 'confianza', 'dormir', 'publico', 'peso', 'pareja'])}
 """)
 
@@ -425,6 +425,7 @@ pages["/rtt/"] = dict(title="Terapia de Transformación Rápida (RTT): sesión, 
   {sec_title("Preguntas frecuentes", ("Ver todas", "/preguntas-frecuentes/"))}
   <div class="acc stagger">{''.join(f'<div class="acc__item"><button class="acc__q">{q}<i></i></button><div class="acc__a"><div><div class="inner"><p>{a}</p></div></div></div></div>' for q, a in [("¿Cómo se siente estar hipnotizado?", "La mayoría de las personas se siente muy relajada. Estás 100% en control de tu cuerpo y solo aceptas las sugerencias que tú quieras."), ("¿Por qué RTT (Rapid Transformational Therapy) sana en una sola sesión?", "La hipnosis permite identificar el origen de las creencias que te bloquean. Al observarlas desde tu mente adulta, es fácil dejarlas ir."), ("¿Cuándo veo los resultados?", "Pueden ser inmediatos, progresivos en 10 a 21 días, o retroactivos: a veces quienes te rodean notan el cambio primero."), ("¿Puedo hacer la sesión por Zoom?", "Sí. Las sesiones pueden ser presenciales o por Zoom.")])}</div>
 </div></section>
+<!--HOME_GUIAS-->
 {tcards(['rtt', 'confianza', 'motivacion'])}
 """, cta_title="¿Lista para ir a la raíz?", cta_sub="Agenda tu llamada inicial de 20 minutos y resolvemos todas tus dudas.")
 
@@ -779,6 +780,11 @@ import guias as _guias
 pages["/guias/"] = _guias.guias_index(IMG)
 for _g in _guias.GUIAS:
     pages[f"/guias/{_g['slug']}/"] = _guias.guia_page(_g, IMG)
+# Bloque «Guías» en el inicio: enlaces directos a las guías más recientes (ayuda a que Google las descubra y rastree)
+_home_cards = ''.join(f"""<a class="gcard fade" href="/guias/{g['slug']}/"><div class="gcard__img"><img src="{IMG}{g['img']}" alt="{html.escape(g['h1'])}" loading="lazy"></div><div class="gcard__body"><span class="kicker">{g['read']}</span><h3 style="font-family:var(--serif,inherit);font-weight:400;font-size:1.35rem;line-height:1.25;margin:10px 0 10px">{g['h1']}</h3><p>{g['card']}</p><span class="gcard__more">Leer la guía →</span></div></a>""" for g in sorted(_guias.GUIAS, key=lambda x: x['date'], reverse=True)[:3])
+for _pp in ("/", "/rtt/"):
+    pages[_pp]["body"] = pages[_pp]["body"].replace("<!--HOME_GUIAS-->", f"""<section class="pad-s bg-stone"><div class="wrap">{sec_title("Guías para entender la hipnoterapia", ("Ver todas", "/guias/"))}<div class="gcards">{_home_cards}</div></div></section>""")
+
 
 # ------------------------------------------------------------------ BUILD
 for path, p in pages.items():

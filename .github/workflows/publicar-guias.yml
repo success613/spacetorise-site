@@ -1,0 +1,37 @@
+# Publica las guías programadas (guias.py → campo date) cuando llega su fecha.
+# Corre cada día a las 6:00 a. m. de Bogotá (11:00 UTC): reconstruye el sitio y,
+# si cambió algo (por ejemplo, una guía nueva cuya fecha ya llegó), hace commit y push.
+# El push dispara el despliegue en Vercel.
+name: Publicar guías programadas
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Construir sitio
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python build.py
+      - name: Publicar si hay cambios
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "Clicalto"
+            git config user.email "success@thrust-x.com"
+            git add -A
+            git commit -m "Publicación programada de guías ($(TZ=America/Bogota date +%F))"
+            git push
+          else
+            echo "Nada que publicar hoy."
+          fi

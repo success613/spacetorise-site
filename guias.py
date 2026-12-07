@@ -206,6 +206,194 @@ GUIAS.append(dict(
     body=G2_BODY, faq=G2_FAQ,
 ))
 
+# ------------------------------------------------------------------ GUÍA 3 · dic 2026 (autohipnosis)
+G3_FAQ = [
+    ("¿La autohipnosis es peligrosa?",
+     "Para la mayoría de las personas es una práctica segura: estás consciente y puedes salir del estado de relajación cuando quieras. No la practiques mientras conduces o manejas maquinaria. Si tienes un diagnóstico de enfermedad mental grave, por ejemplo con síntomas psicóticos, consulta antes con tu médico."),
+    ("¿Cuánto tiempo hay que practicar para notar resultados?",
+     "Depende del objetivo. Muchas personas notan más calma desde las primeras sesiones; los cambios de hábitos suelen pedir práctica diaria durante varias semanas. Por eso en RTT se recomienda escuchar el audio personalizado durante al menos 21 días."),
+    ("¿Qué pasa si me quedo dormido durante la autohipnosis?",
+     "No pasa nada. Si practicas acostado y cansado, es fácil dormirse. Si tu objetivo no es dormir, practica sentado y a una hora en la que estés despierto."),
+    ("¿Es lo mismo autohipnosis que meditación?",
+     "Se parecen: en las dos enfocas la atención y te relajas. La diferencia es que en la autohipnosis entras al estado de relajación con un objetivo concreto y trabajas con sugerencias e imágenes dirigidas a ese objetivo."),
+    ("¿Los audios de autohipnosis sirven igual que hacerlo solo?",
+     "Un audio guiado hace la inducción por ti, así que es la forma más fácil de empezar. Con el tiempo puedes aprender a hacerlo sin audio. Ambas formas son autohipnosis: el estado lo generas tú."),
+    ("¿La autohipnosis reemplaza una sesión de hipnoterapia?",
+     "No. La autohipnosis es útil para relajarte y reforzar hábitos. Cuando un patrón tiene raíces más profundas, una sesión con un hipnoterapeuta ayuda a encontrar el origen, algo difícil de hacer solo."),
+]
+
+G3_BODY = f"""
+<p class="lead-p">La <strong>autohipnosis</strong> es la capacidad de llevarte tú mismo a un estado de relajación y atención concentrada para trabajar un objetivo: dormir mejor, calmar la ansiedad, reforzar un hábito o sentirte más seguro. En esta guía te contamos qué es, qué dice la evidencia, cómo hacerla paso a paso y cuándo conviene buscar acompañamiento profesional.</p>
+
+<nav class="toc" aria-label="Contenido de la guía"><span class="kicker">En esta guía</span><ol>
+<li><a href="#que-es">Qué es la autohipnosis</a></li>
+<li><a href="#funciona">¿Funciona? Lo que dice la evidencia</a></li>
+<li><a href="#paso-a-paso">Cómo hacer autohipnosis paso a paso</a></li>
+<li><a href="#audios">Autohipnosis guiada con audios</a></li>
+<li><a href="#errores">Errores comunes al empezar</a></li>
+<li><a href="#terapeuta">Autohipnosis o sesión con un terapeuta</a></li>
+</ol></nav>
+
+<h2 id="que-es">¿Qué es la autohipnosis?</h2>
+<p>Es un estado de <strong>atención concentrada y relajación profunda</strong> que tú mismo induces con la respiración, la imaginación y unas frases dirigidas a un objetivo. Se parece a esos momentos en los que estás tan absorto en una película o un libro que dejas de notar lo que pasa alrededor.</p>
+<p>Un dato que sorprende: el Centro Osher de Salud Integrativa de la Universidad de Wisconsin explica en su guía para pacientes que la hipnosis no puede hacerse sin tu cooperación y que, por eso, <strong>toda hipnosis es autohipnosis</strong>. El terapeuta guía; el estado lo generas tú. Durante la autohipnosis sigues consciente y en control: puedes abrir los ojos y volver cuando quieras.</p>
+
+<h2 id="funciona">¿Funciona? Lo que dice la evidencia</h2>
+<p>La <strong>Clínica Mayo</strong> señala que, con el tiempo, una persona puede aprender a practicar autohipnosis y alcanzar un estado de relajación y calma sin la guía de un terapeuta, una habilidad útil en muchas situaciones, por ejemplo antes de una cirugía o de un procedimiento médico.</p>
+<p>Hay datos recientes a gran escala: un estudio de investigadores de la <strong>Universidad de Stanford</strong>, publicado en 2025 en la revista <em>npj Digital Medicine</em>, analizó más de 282.000 sesiones de autohipnosis hechas con una app por 84.395 personas. El nivel de estrés que reportaban bajó después de cada una de las primeras diez sesiones.</p>
+<p>Para ser honestos con los datos: ese estudio es observacional (no compara contra un grupo sin hipnosis) y mide cómo se siente la persona justo después de la sesión. Es una señal prometedora, no una garantía. Y la respuesta a la hipnosis varía de una persona a otra.</p>
+
+<h2 id="paso-a-paso">Cómo hacer autohipnosis paso a paso</h2>
+<p>Una sesión sencilla dura entre 10 y 20 minutos. Haz la prueba hoy:</p>
+<ol>
+<li><strong>Define un objetivo y una frase.</strong> Escoge una sola cosa y escríbela en presente y en positivo. Por ejemplo: «Me duermo con facilidad y descanso profundamente» en lugar de «ya no tengo insomnio».</li>
+<li><strong>Prepara el espacio.</strong> Un lugar tranquilo, el celular en silencio y una postura cómoda, sentado o recostado.</li>
+<li><strong>Induce la relajación.</strong> Fija la mirada en un punto, respira lento y profundo, y deja que los párpados se cierren cuando se sientan pesados. Recorre el cuerpo de la cabeza a los pies soltando la tensión de cada parte.</li>
+<li><strong>Profundiza con una imagen.</strong> Imagina una escalera de diez escalones que baja a un lugar donde te sientes en paz. Cuenta de 10 a 1 mientras bajas, y en cada escalón relájate un poco más.</li>
+<li><strong>Trabaja tu objetivo.</strong> Ya en ese lugar, repite tu frase varias veces, despacio, y visualízate viviéndola: cómo te ves, qué sientes, qué haces distinto.</li>
+<li><strong>Regresa.</strong> Dite que vas a volver al contar de 1 a 5, sintiéndote despierto y bien. Al llegar a 5, abre los ojos, estira el cuerpo y tómate un momento antes de levantarte.</li>
+</ol>
+<div class="callout"><p><strong>La clave es la repetición.</strong> Una sesión ayuda a relajarte; los cambios de hábito llegan con la práctica diaria. Elige un momento fijo del día, como antes de dormir, y mantenlo durante algunas semanas.</p></div>
+
+<h2 id="audios">Autohipnosis guiada con audios</h2>
+<p>Al comienzo puede costar guiarte a ti mismo y mantener la concentración. Un <strong>audio de autohipnosis guiada</strong> hace la inducción por ti: solo tienes que escuchar con audífonos y dejarte llevar. Es la forma más sencilla de empezar y de crear el hábito.</p>
+<p>En la <a href="/shop/">tienda de Space to Rise</a> encuentras audios de autohipnosis creados por Andrea Zafra para objetivos concretos, como <a href="/shop/dile-adios-al-insomnio/">dormir mejor</a>, <a href="/shop/supera-la-ansiedad/">calmar la ansiedad</a>, <a href="/shop/aumenta-tu-autoestima-y-la-confianza-en-ti/">fortalecer la autoestima</a> o <a href="/shop/deja-de-procrastinar-y-cumple-tus-objetivos/">dejar de procrastinar</a>.</p>
+
+<h2 id="errores">Errores comunes al empezar</h2>
+<ul>
+<li><strong>Esperar sentir algo «raro».</strong> La autohipnosis se parece más a una relajación profunda que a un trance de película. Si te sentiste tranquilo y concentrado, lo hiciste bien.</li>
+<li><strong>Querer cambiarlo todo a la vez.</strong> Un objetivo por sesión funciona mejor que una lista larga.</li>
+<li><strong>Usar frases en negativo.</strong> «No quiero sentir ansiedad» pone la atención en la ansiedad. Mejor: «Me siento en calma y en control».</li>
+<li><strong>Forzarlo.</strong> Si aparecen pensamientos, déjalos pasar y vuelve a tu respiración. No hay que hacerlo perfecto.</li>
+<li><strong>Practicar una sola vez.</strong> Los resultados vienen de la constancia.</li>
+</ul>
+
+<h2 id="terapeuta">¿Autohipnosis o una sesión con un terapeuta?</h2>
+<p>La autohipnosis es una gran herramienta para relajarte y reforzar cambios. Pero cuando un patrón se repite una y otra vez, como un miedo, un bloqueo o un hábito que no logras dejar, muchas veces tiene una raíz que es difícil encontrar solo. En una sesión de <a href="/guias/que-es-la-hipnoterapia-rtt/">hipnoterapia RTT</a>, el terapeuta te guía para encontrar ese origen, entenderlo y reemplazar la creencia que lo sostiene. Después, el audio personalizado que recibes funciona como tu práctica diaria de autohipnosis.</p>
+<div class="callout"><p><strong>Precauciones.</strong> No practiques autohipnosis mientras conduces o haces algo que requiera tu atención. Si tienes un diagnóstico de enfermedad mental grave, consulta antes con tu médico tratante. La autohipnosis <strong>complementa, no reemplaza</strong>, el diagnóstico ni el tratamiento médico o psicológico.</p></div>
+<div class="inline-cta"><p>¿Quieres ir a la raíz de lo que te bloquea?</p><a class="pill solid" href="/agenda/"><span>Agenda tu llamada inicial</span></a></div>
+
+<h2 id="preguntas">Preguntas frecuentes</h2>
+<div class="acc">{''.join(f'<div class="acc__item"><button class="acc__q">{q}<i></i></button><div class="acc__a"><div><div class="inner"><p>{a}</p></div></div></div></div>' for q, a in G3_FAQ)}</div>
+
+<div class="sources"><span class="kicker">Fuentes</span><ul>
+<li><a href="https://www.mayoclinic.org/es/tests-procedures/hypnosis/about/pac-20394405" target="_blank" rel="noopener">Clínica Mayo · Hipnosis: descripción general, usos y riesgos</a></li>
+<li><a href="https://kb.wisc.edu/osher/150537" target="_blank" rel="noopener">Universidad de Wisconsin, Centro Osher de Salud Integrativa · Self-Hypnosis: guía para pacientes</a></li>
+<li><a href="https://doi.org/10.1038/s41746-025-02182-0" target="_blank" rel="noopener">Tran, Spiegel y otros (Stanford) · Effects of app delivered self hypnosis on stress management, npj Digital Medicine (2025)</a></li>
+<li><a href="https://my.clevelandclinic.org/health/treatments/22676-hypnosis" target="_blank" rel="noopener">Cleveland Clinic · Hypnosis</a></li>
+</ul><p class="small muted">Esta guía es informativa y no sustituye la valoración de un profesional de la salud.</p></div>
+"""
+
+GUIAS.append(dict(
+    slug="autohipnosis",
+    title="Autohipnosis: qué es y cómo hacerla paso a paso | Space to Rise",
+    h1="Autohipnosis: qué es, cómo hacerla paso a paso y qué puedes esperar",
+    desc="Qué es la autohipnosis, qué dice la evidencia, cómo hacerla paso a paso en 10 minutos, errores comunes y cuándo conviene una sesión con un hipnoterapeuta.",
+    card="Qué es, qué dice la evidencia, una técnica de seis pasos para empezar hoy y los errores más comunes.",
+    img="p/heal.jpg",
+    date="2026-12-07", date_h="7 de diciembre de 2026", read="7 min de lectura",
+    body=G3_BODY, faq=G3_FAQ,
+))
+
+# ------------------------------------------------------------------ GUÍA 4 · dic 2026 (creencias limitantes) · PROGRAMADA: se publica sola el 21 dic
+G4_FAQ = [
+    ("¿Qué es una creencia limitante?",
+     "Es una convicción sobre ti, los demás o el mundo que das por cierta y que te frena, por ejemplo «no soy suficiente» o «el dinero siempre es difícil». Como se siente como un hecho y no como una opinión, rara vez la cuestionas."),
+    ("¿Cuáles son las creencias limitantes más comunes?",
+     "Algunas muy frecuentes son «no soy suficiente», «no merezco cosas buenas», «si muestro quién soy me van a rechazar», «tengo que hacerlo todo solo» y «no soy bueno para…» (los números, hablar en público, las relaciones)."),
+    ("¿Cómo sé si tengo una creencia limitante?",
+     "Presta atención a las frases con «siempre», «nunca» o «no puedo», a los patrones que se repiten en distintas áreas de tu vida y a las reacciones emocionales que se sienten más grandes que la situación."),
+    ("¿Se pueden cambiar las creencias limitantes?",
+     "Sí. Las creencias se aprendieron y se pueden actualizar. Requiere identificarlas, entender de dónde vienen, cuestionarlas y practicar una creencia nueva hasta que se vuelva natural."),
+    ("¿Cómo trabaja RTT las creencias limitantes?",
+     "En una sesión de RTT se usa la hipnosis para encontrar las experiencias en las que se formó la creencia, entender por qué tuvo sentido en ese momento y reemplazarla por una nueva. Después se refuerza con un audio personalizado durante al menos 21 días."),
+    ("¿Cuándo debo buscar ayuda profesional?",
+     "Si una creencia te genera un malestar intenso, afecta tu trabajo, tus relaciones o tu salud, o viene acompañada de ansiedad o tristeza persistentes, busca acompañamiento profesional."),
+]
+
+G4_BODY = f"""
+<p class="lead-p">«No soy suficiente», «no merezco que me vaya bien», «para mí todo es más difícil». Las <strong>creencias limitantes</strong> son ideas que aprendimos en algún momento y que seguimos tomando como verdades, aunque nos frenen. En esta guía te contamos qué son, cómo se forman, ejemplos comunes, cómo detectarlas y cómo empezar a transformarlas.</p>
+
+<nav class="toc" aria-label="Contenido de la guía"><span class="kicker">En esta guía</span><ol>
+<li><a href="#que-son">Qué son las creencias limitantes</a></li>
+<li><a href="#como-se-forman">Cómo se forman</a></li>
+<li><a href="#ejemplos">Ejemplos de creencias limitantes</a></li>
+<li><a href="#detectar">Cómo detectarlas</a></li>
+<li><a href="#ciencia">Lo que dice la ciencia sobre el poder de las creencias</a></li>
+<li><a href="#transformar">Cómo transformarlas</a></li>
+</ol></nav>
+
+<h2 id="que-son">¿Qué son las creencias limitantes?</h2>
+<p>Son convicciones profundas sobre ti, sobre los demás o sobre el mundo que te impiden avanzar. En psicología se habla de <strong>creencias centrales</strong> o nucleares: ideas globales y absolutas que funcionan como un lente a través del cual interpretas cada situación.</p>
+<p>Por eso dos personas pueden vivir exactamente lo mismo y reaccionar de forma muy distinta. Ante una mala nota, quien cree «soy un fracaso» piensa «¿para qué intentarlo?»; quien no tiene esa creencia piensa «tengo que estudiar distinto». Y aunque una creencia no sea cierta, igual moldea lo que piensas, sientes y haces.</p>
+
+<h2 id="como-se-forman">¿Cómo se forman?</h2>
+<p>La mayoría se forman temprano, a partir de experiencias que se repiten, de lo que escuchamos de nuestros padres y cuidadores, de la escuela y de la cultura. Un niño que siente que solo recibe atención cuando saca buenas notas puede concluir «solo valgo si soy perfecto». En ese momento, la conclusión tenía sentido. De adulto, sigue operando sin que te des cuenta.</p>
+<p>Una vez instalada, la creencia se protege a sí misma: la mente tiende a notar y recordar lo que la confirma y a pasar por alto lo que la contradice.</p>
+
+<h2 id="ejemplos">Ejemplos de creencias limitantes</h2>
+<ul>
+<li><strong>Sobre ti:</strong> «no soy suficiente», «no soy inteligente», «no merezco cosas buenas», «soy un fraude», «no soy bueno para los números».</li>
+<li><strong>Sobre los demás:</strong> «si muestro quién soy me van a rechazar», «no se puede confiar en nadie», «tengo que hacerlo todo solo».</li>
+<li><strong>Sobre el mundo:</strong> «el dinero siempre es difícil», «el amor duele», «ya es tarde para cambiar», «para lograr algo hay que sufrir».</li>
+</ul>
+<p>Marisa Peer, la creadora de RTT, dedicó un libro entero, <em>I Am Enough</em> («Soy suficiente»), a transformar la primera de ellas.</p>
+
+<h2 id="detectar">Cómo detectar tus creencias limitantes</h2>
+<ul>
+<li><strong>Escucha tus absolutos:</strong> frases con «siempre», «nunca», «todos», «nadie» o «no puedo».</li>
+<li><strong>Busca patrones que se repiten:</strong> el mismo tipo de relación, el mismo techo en el trabajo, el mismo punto en el que abandonas un proyecto.</li>
+<li><strong>Observa las reacciones desproporcionadas:</strong> cuando algo pequeño te duele mucho, suele tocar una creencia más profunda.</li>
+<li><strong>Pregúntate qué significa:</strong> ante un pensamiento como «no me respondieron el mensaje», pregúntate «¿y eso qué dice de mí?». Repite la pregunta hasta llegar a una frase sobre ti, como «no soy importante». Muchas veces ahí está la creencia.</li>
+</ul>
+
+<h2 id="ciencia">Lo que dice la ciencia sobre el poder de las creencias</h2>
+<p>La psicóloga <strong>Carol Dweck</strong>, de la Universidad de Stanford, lleva décadas estudiando cómo lo que creemos sobre nuestras capacidades influye en lo que logramos. Sus investigaciones muestran que quienes creen que sus habilidades pueden desarrollarse («mentalidad de crecimiento») tienden a rendir mejor que quienes creen que son fijas.</p>
+<p>Lo más interesante es que esas creencias se pueden cambiar: en un estudio nacional publicado en la revista <em>Nature</em> en 2019, con una muestra de 12.000 estudiantes de noveno grado en Estados Unidos, un curso en línea de solo 50 minutos para cultivar una mentalidad de crecimiento mejoró las calificaciones de los estudiantes que lo tomaron, en especial las de quienes tenían notas más bajas.</p>
+
+<h2 id="transformar">Cómo transformar una creencia limitante</h2>
+<ol>
+<li><strong>Nómbrala.</strong> Escríbela tal cual aparece en tu cabeza. Lo que no se nombra no se puede cambiar.</li>
+<li><strong>Busca su origen.</strong> Pregúntate cuándo la sentiste por primera vez y quién te la enseñó, con palabras o con hechos.</li>
+<li><strong>Cuestiónala.</strong> ¿Es cierta siempre? ¿Qué pruebas tienes en contra? ¿Le dirías lo mismo a alguien que quieres?</li>
+<li><strong>Elige una creencia nueva y creíble.</strong> Si «soy suficiente» todavía te suena falso, empieza por «estoy aprendiendo a valorarme».</li>
+<li><strong>Repítela en estado de relajación.</strong> La <a href="/guias/autohipnosis/">autohipnosis</a> es una buena forma de practicar la nueva creencia todos los días.</li>
+<li><strong>Actúa como si ya fuera cierta.</strong> Pequeñas acciones coherentes con la nueva creencia le dan pruebas a tu mente de que es verdad.</li>
+</ol>
+<h3 style="margin-top:1.6em">Cómo trabaja RTT las creencias limitantes</h3>
+<p>Algunas creencias están tan arraigadas que es difícil llegar a ellas solo. En una sesión de <a href="/guias/que-es-la-hipnoterapia-rtt/">hipnoterapia RTT</a> se usa la hipnosis para encontrar las experiencias en las que se formó la creencia, entender por qué en ese momento tuvo sentido y reemplazarla por una nueva. Luego se refuerza con un audio personalizado durante al menos 21 días.</p>
+<div class="callout"><p><strong>Cuándo buscar ayuda.</strong> Si una creencia te genera un malestar intenso, afecta tu trabajo, tus relaciones o tu salud, o viene con ansiedad o tristeza persistentes, busca acompañamiento profesional. Esta guía es informativa y no reemplaza el diagnóstico ni el tratamiento médico o psicológico.</p></div>
+<div class="inline-cta"><p>¿Quieres transformar la creencia que más te frena?</p><a class="pill solid" href="/agenda/"><span>Agenda tu llamada inicial</span></a></div>
+
+<h2 id="preguntas">Preguntas frecuentes</h2>
+<div class="acc">{''.join(f'<div class="acc__item"><button class="acc__q">{q}<i></i></button><div class="acc__a"><div><div class="inner"><p>{a}</p></div></div></div></div>' for q, a in G4_FAQ)}</div>
+
+<div class="sources"><span class="kicker">Fuentes</span><ul>
+<li><a href="https://greybruce.cmha.ca/wp-content/uploads/2023/08/core-beliefs-info-sheet.pdf" target="_blank" rel="noopener">Canadian Mental Health Association / Therapist Aid · What are Core Beliefs?</a></li>
+<li><a href="https://news.stanford.edu/stories/2019/08/changing-students-mindsets-learning-improves-grades" target="_blank" rel="noopener">Stanford News · Changing students’ mindsets about learning improves their grades (2019)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6594552/" target="_blank" rel="noopener">Dweck y Yeager · Mindsets: A View From Two Eras, Perspectives on Psychological Science</a></li>
+</ul><p class="small muted">Esta guía es informativa y no sustituye la valoración de un profesional de la salud.</p></div>
+"""
+
+GUIAS.append(dict(
+    slug="creencias-limitantes",
+    title="Creencias limitantes: qué son, ejemplos y cómo transformarlas | Space to Rise",
+    h1="Creencias limitantes: qué son, ejemplos y cómo transformarlas",
+    desc="Qué son las creencias limitantes, cómo se forman, ejemplos comunes, cómo detectarlas y seis pasos para transformarlas. Lo que dice la ciencia y cómo las trabaja RTT.",
+    card="Qué son, cómo se forman, ejemplos comunes, cómo detectarlas y seis pasos para transformarlas.",
+    img="p/rtt-mariposa.jpg",
+    date="2026-12-21", date_h="21 de diciembre de 2026", read="8 min de lectura",
+    body=G4_BODY, faq=G4_FAQ,
+))
+
+# ------------------------------------------------------------------ Publicación programada
+# Solo se publican las guías cuya fecha ya llegó (hora de Bogotá). Un GitHub Action
+# (.github/workflows/publicar-guias.yml) reconstruye el sitio cada mañana y publica las que tocan.
+import datetime as _dt
+_HOY = (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=5)).date().isoformat()
+GUIAS_PROGRAMADAS = [g for g in GUIAS if g['date'] > _HOY]
+GUIAS = [g for g in GUIAS if g['date'] <= _HOY]
+
 
 def guia_page(g, IMG):
     url = f"https://spacetorise.com/guias/{g['slug']}/"

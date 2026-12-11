@@ -794,7 +794,19 @@ for path, p in pages.items():
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(head(p['title'], p['desc'], path, portal=p.get('portal', False), og=p.get('og'), ld=p.get('ld')) + p['body'] + foot(**fkw))
     print('wrote', path)
 pub = [p for p, v in pages.items() if not v.get('portal')]
-open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://spacetorise.com{p}</loc></url>' for p in pub) + '</urlset>')
+# lastmod: fecha real del último cambio de contenido de cada página (ayuda a Google a priorizar qué rastrear).
+# Actualizar LASTMOD a mano cuando se cambie el contenido de una página; las guías usan su fecha/updated.
+LASTMOD = {"/": "2026-12-07", "/rtt/": "2026-12-07", "/gong/": "2026-11-27", "/agenda/": "2026-11-14", "/coaching/": "2026-11-14",
+           "/kids/": "2026-11-14", "/shop/": "2026-11-14", "/preguntas-frecuentes/": "2026-11-27", "/guias/": "2026-12-07"}
+for _g in _guias.GUIAS:
+    LASTMOD[f"/guias/{_g['slug']}/"] = _g.get('updated', _g['date'])
+for _p in pages:
+    if _p.startswith('/shop/') and _p not in LASTMOD:
+        LASTMOD[_p] = "2026-11-14"
+if _guias.GUIAS:
+    LASTMOD["/guias/"] = max(g.get('updated', g['date']) for g in _guias.GUIAS)
+    LASTMOD["/"] = max(LASTMOD["/"], LASTMOD["/guias/"]); LASTMOD["/rtt/"] = max(LASTMOD["/rtt/"], LASTMOD["/guias/"])
+open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://spacetorise.com{p}</loc>' + (f'<lastmod>{LASTMOD[p]}</lastmod>' if p in LASTMOD else '') + '</url>' for p in pub) + '</urlset>')
 open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /mis-audios/\nDisallow: /checkout/\nDisallow: /checkout/gracias/\n\nUser-agent: GPTBot\nAllow: /\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: ChatGPT-User\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: https://spacetorise.com/sitemap.xml\n')
 open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8').write(f"""# Space to Rise
 

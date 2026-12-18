@@ -591,6 +591,25 @@ pages["/empresas/"] = dict(title="Bienestar laboral para empresas · Talleres y 
 """, cta=False)
 
 # ------------------------------------------------------------------ SHOP
+# Catálogo renderizado en el HTML (antes solo lo pintaba shop.js): así Google ve los enlaces a las 15 fichas
+# sin depender de JavaScript. shop.js lo reemplaza con el mismo marcado al cargar.
+SHOP_CATS = {'cuerpo-mente': 'Trabaja en ti: sana tu cuerpo y tu mente', 'liberate': 'Libérate de todo lo que no quieres', 'miedos': 'Supera tus miedos para que nada te detenga', 'profesional': 'Desarrollo profesional', 'proyectos': 'Proyectos de vida', 'kids': 'Kids · Para niños'}
+
+
+def shop_grid_html():
+    def card(x):
+        return (f'<article class="disc"><a class="disc__art" href="/shop/{x["slug"]}/"><img src="{x["cover"]}" alt="{x["name"]}" loading="lazy"><span class="disc__hole"></span></a>'
+                f'<h4><a href="/shop/{x["slug"]}/">{x["name"]}</a></h4><div class="price">{fmt(x["price"])} <span class="usd">· US${usd(x["price"])}</span></div>'
+                f'<button class="add" data-add="{x["id"]}">Añadir</button></article>')
+    out = ''
+    for c in SHOP_CATS:
+        items = [x for x in PRODUCTS if x['category'] == c]
+        body = (f'<div class="discs stagger">{"".join(card(x) for x in items)}</div>' if items else
+                '<div class="notice"><strong style="font-weight:500">Muy pronto.</strong> Audios de autohipnosis para niños: autoestima, sueño tranquilo, exámenes y ansiedad. Mientras tanto, conoce las <a href="/kids/" style="text-decoration:underline">sesiones RTT Kids</a>.</div>')
+        out += f'<div class="fade catgroup" id="{c}" data-catgroup="{c}"><div class="cat-title"><h3>{SHOP_CATS[c]}</h3><span>{str(len(items)) + " audios" if items else "próximamente"}</span></div>{body}</div>'
+    return out
+
+
 pages["/shop/"] = dict(title="Audios de autohipnosis guiada · Tienda y cursos | Space to Rise",
  desc="Audios de autohipnosis guiada para bajar de peso, dormir bien, superar la ansiedad y el miedo a volar. Reprograma tu mente en 15–20 minutos al día.", og="/assets/img/p/shop-hero.jpg",
  body=hero(IMG + "p/shop-hero.jpg", "Reconfigura tu cerebro en menos de 20 minutos al día", "Audios de autohipnosis y cursos para crear cambios permanentes en tu vida, desde donde estés.", kicker="Shop · Audios de autohipnosis y cursos", pos="center 25%", btn="Ver audios", href="#audios", cta2=("Ver cursos", "#cursos")) + f"""
@@ -601,7 +620,7 @@ pages["/shop/"] = dict(title="Audios de autohipnosis guiada · Tienda y cursos |
   <div class="feature__media"><div class="media video wide"><video src="/assets/video/autohipnosis.mp4" poster="{IMG}../video/autohipnosis-poster.jpg" muted loop playsinline preload="metadata" data-start="6"></video><button class="unmute" type="button" aria-label="Ver con sonido">Ver</button></div></div>
 </div></section>
 <section id="cursos" class="pad-s bg-stone"><div class="wrap">{sec_title("Cursos")}{courses_html()}</div></section>
-<section id="audios" class="pad-s"><div class="wrap">{sec_title("Audios de autohipnosis")}<div class="chips stagger" data-chips><button class="chip on" data-cat="all">Todos</button>{''.join(f'<button class="chip" data-cat="{c}">{n}</button>' for c, n, _ in AUDIO_CATS)}</div><div data-shop></div></div></section>
+<section id="audios" class="pad-s"><div class="wrap">{sec_title("Audios de autohipnosis")}<div class="chips stagger" data-chips><button class="chip on" data-cat="all">Todos</button>{''.join(f'<button class="chip" data-cat="{c}">{n}</button>' for c, n, _ in AUDIO_CATS)}</div><div data-shop>{shop_grid_html()}</div></div></section>
 <section class="pad-s bg-blush"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap"><div><span class="kicker fade">¿Quieres algo hecho solo para ti?</span><h2 class="display-m lines" style="margin:12px 0 10px">Tu audio personal llega con tu sesión de RTT (Rapid Transformational Therapy)</h2><p class="fade d1" style="margin:0;max-width:60ch">En cada sesión de RTT (Rapid Transformational Therapy) creo un audio de transformación personal, diseñado para tu historia y tus objetivos.</p></div><a class="pill solid fade d2" href="/agenda/"><span>Agenda tu sesión</span></a></div></section>
 {tcards(['dormir', 'peso', 'avion'], bg="")}
 """, cta=False)
@@ -609,7 +628,11 @@ pages["/shop/"] = dict(title="Audios de autohipnosis guiada · Tienda y cursos |
 # ------------------------------------------------------------------ PRODUCT PAGES
 CATN = {c: n for c, n, _ in AUDIO_CATS}
 for p in PRODUCTS:
-    others = [x for x in PRODUCTS if x['id'] != p['id']][:3]
+    # Relacionados: primero los de la misma categoría y luego los siguientes del catálogo (en rueda),
+    # para que cada audio reciba enlaces desde varias fichas y no siempre los mismos tres.
+    _i = PRODUCTS.index(p)
+    _ring = PRODUCTS[_i + 1:] + PRODUCTS[:_i]
+    others = ([x for x in _ring if x['category'] == p['category']] + [x for x in _ring if x['category'] != p['category']])[:3]
     rel = ''.join(f'<a class="disc" href="/shop/{x["slug"]}/"><div class="disc__art"><img src="{x["cover"]}" alt="{x["name"]}" loading="lazy"><span class="disc__hole"></span></div><h4>{x["name"]}</h4><div class="price">{fmt(x["price"])} <span class="usd">· US${usd(x["price"])}</span></div></a>' for i, x in enumerate(others))
     seo_t = {'a10735': 'Hipnosis para bajar de peso · Audio', 'a10736': 'Hipnosis para dormir bien · Audio', 'a7143': 'Hipnosis para la ansiedad · Audio', 'a11260': 'Hipnosis para el miedo a volar · Audio', 'a11258': 'Hipnosis para dejar de vapear · Audio', 'a10737': 'Hipnosis para hablar en público · Audio', 'a10733': 'Hipnosis para la autoestima · Audio', 'a7151': 'Autohipnosis para atraer abundancia · Audio', 'a7154': 'Autohipnosis para el amor propio · Audio', 'a10742': 'Hipnosis para dejar de procrastinar · Audio', 'a11254': 'Hipnosis para pasar exámenes · Audio', 'a11256': 'Autohipnosis para atraer a tu pareja ideal · Audio', 'a10743': 'Hipnoparto · Audio de autohipnosis', 'a10741': 'Hipnosis para la fertilidad y FIV · Audio', 'a11257': 'Autohipnosis de energía sanadora · Audio'}
     ld = json.dumps({"@context": "https://schema.org", "@type": "Product", "name": p['name'], "image": "https://spacetorise.com" + p['cover'], "description": p['short'].strip(), "brand": {"@type": "Brand", "name": "Space to Rise"}, "offers": {"@type": "Offer", "priceCurrency": "COP", "price": p['price'], "availability": "https://schema.org/InStock", "url": f"https://spacetorise.com/shop/{p['slug']}/"}}, ensure_ascii=False)
@@ -797,12 +820,12 @@ pub = [p for p, v in pages.items() if not v.get('portal')]
 # lastmod: fecha real del último cambio de contenido de cada página (ayuda a Google a priorizar qué rastrear).
 # Actualizar LASTMOD a mano cuando se cambie el contenido de una página; las guías usan su fecha/updated.
 LASTMOD = {"/": "2026-12-07", "/rtt/": "2026-12-07", "/gong/": "2026-11-27", "/agenda/": "2026-11-14", "/coaching/": "2026-11-14",
-           "/kids/": "2026-11-14", "/shop/": "2026-11-14", "/preguntas-frecuentes/": "2026-11-27", "/guias/": "2026-12-07"}
+           "/kids/": "2026-11-14", "/shop/": "2026-12-18", "/preguntas-frecuentes/": "2026-11-27", "/guias/": "2026-12-07"}
 for _g in _guias.GUIAS:
     LASTMOD[f"/guias/{_g['slug']}/"] = _g.get('updated', _g['date'])
 for _p in pages:
     if _p.startswith('/shop/') and _p not in LASTMOD:
-        LASTMOD[_p] = "2026-11-14"
+        LASTMOD[_p] = "2026-12-18"  # bloque de relacionados por categoría
 if _guias.GUIAS:
     LASTMOD["/guias/"] = max(g.get('updated', g['date']) for g in _guias.GUIAS)
     LASTMOD["/"] = max(LASTMOD["/"], LASTMOD["/guias/"]); LASTMOD["/rtt/"] = max(LASTMOD["/rtt/"], LASTMOD["/guias/"])
